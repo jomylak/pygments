@@ -180,7 +180,11 @@ class CSharpLexer(RegexLexer):
             ],
             'namespace': [
                 (r'(?=\()', Text, '#pop'),  # using (resource)
-                ('(' + cs_ident + r'|\.)+', Name.Namespace, '#pop'),
+                (r'(static)(\s+)', bygroups(Keyword, Whitespace)),  # using static
+                # a name that is not followed by a variable is a namespace
+                (cs_ident + r'(?:\.' + cs_ident + r')*(?=\s*[;={])',
+                 Name.Namespace, '#pop'),
+                default('#pop'),  # using var x = ...;
             ],
             # $"..." ends at the end of the line, as "..." does
             'interp-string': [

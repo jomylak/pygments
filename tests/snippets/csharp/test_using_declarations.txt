@@ -1,0 +1,42 @@
+---input---
+using static System.Math;
+using var f = File.Open(p);
+using Stream s = f;
+
+---tokens---
+'using'       Keyword
+' '           Text.Whitespace
+'static'      Keyword
+' '           Text.Whitespace
+'System.Math' Name.Namespace
+';'           Punctuation
+'\n'          Text.Whitespace
+
+'using'       Keyword
+' '           Text.Whitespace
+'var'         Keyword.Type
+' '           Text.Whitespace
+'f'           Name
+' '           Text.Whitespace
+'='           Operator
+' '           Text.Whitespace
+'File'        Name
+'.'           Punctuation
+'Open'        Name
+'('           Punctuation
+'p'           Name
+')'           Punctuation
+';'           Punctuation
+'\n'          Text.Whitespace
+
+'using'       Keyword
+' '           Text.Whitespace
+'Stream'      Name
+' '           Text.Whitespace
+'s'           Name
+' '           Text.Whitespace
+'='           Operator
+' '           Text.Whitespace
+'f'           Name
+';'           Punctuation
+'\n'          Text.Whitespace
