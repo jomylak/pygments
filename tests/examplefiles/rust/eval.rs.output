@@ -614,9 +614,9 @@
 "'"           Operator
 'a'           Name.Attribute
 ' '           Text.Whitespace
-'mut'         Name.Class.Ref
+'mut'         Keyword
 ' '           Text.Whitespace
-'Write'       Name
+'Write'       Name.Class.Ref
 ','           Punctuation
 '\n'          Text.Whitespace
 
@@ -874,9 +874,9 @@
 "'"           Operator
 'a'           Name.Attribute
 ' '           Text.Whitespace
-'mut'         Name.Class.Ref
+'mut'         Keyword
 ' '           Text.Whitespace
-'Write'       Name
+'Write'       Name.Class.Ref
 ','           Punctuation
 ' '           Text.Whitespace
 'debug'       Name

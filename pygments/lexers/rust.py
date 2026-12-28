@@ -225,6 +225,8 @@ class RustLexer(RegexLexer):
             default('#pop'),
         ],
         'type-reference': [
+            # keywords that come before the name of a type; the type follows
+            (r'(?:dyn|impl|mut|fn|unsafe|extern)\b', Keyword),
             (r'(?:r#)?' + ident + r'(?=\s*::)', Name.Namespace.Ref),
             (r'::', Punctuation),
             builtin_funcs_types,

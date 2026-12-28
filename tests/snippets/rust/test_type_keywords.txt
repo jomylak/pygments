@@ -1,0 +1,43 @@
+---input---
+fn f(x: &mut T, y: impl Tr, z: &dyn Tr) -> impl Tr {}
+
+---tokens---
+'fn'          Keyword
+' '           Text.Whitespace
+'f'           Name.Function
+'('           Punctuation
+'x'           Name
+':'           Punctuation
+' '           Text.Whitespace
+'&'           Keyword.Pseudo
+'mut'         Keyword
+' '           Text.Whitespace
+'T'           Name.Class.Ref
+','           Punctuation
+' '           Text.Whitespace
+'y'           Name
+':'           Punctuation
+' '           Text.Whitespace
+'impl'        Keyword
+' '           Text.Whitespace
+'Tr'          Name.Class.Ref
+','           Punctuation
+' '           Text.Whitespace
+'z'           Name
+':'           Punctuation
+' '           Text.Whitespace
+'&'           Keyword.Pseudo
+'dyn'         Keyword
+' '           Text.Whitespace
+'Tr'          Name.Class.Ref
+')'           Punctuation
+' '           Text.Whitespace
+'->'          Punctuation
+' '           Text.Whitespace
+'impl'        Keyword
+' '           Text.Whitespace
+'Tr'          Name.Class.Ref
+' '           Text.Whitespace
+'{'           Punctuation
+'}'           Punctuation
+'\n'          Text.Whitespace
